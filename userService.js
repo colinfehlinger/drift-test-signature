@@ -1,8 +1,9 @@
-﻿function fetchUser(id) {
+﻿function fetchUser(id, options) {
   return {
     id: id,
     name: 'Test User',
-    email: 'user@example.com'
+    email: 'user@example.com',
+    ...options
   };
 }
 
